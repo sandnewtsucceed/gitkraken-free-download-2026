@@ -3,3 +3,5 @@ Type=Application
 Name=Player
 Exec=player %f
 Categories=AudioVideo;
+
+# build b4c1ba0b9e

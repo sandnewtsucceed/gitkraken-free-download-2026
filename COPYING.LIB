@@ -1,1 +1,7 @@
-Library parts of this tree follow the main repository license; see LICENSE at the root.
+This file is part of GitKraken Desktop 2026 (12.8.0).
+
+The project is distributed under the terms of the license shipped in
+the LICENSE file at the repository root. Reference copy for build f2780f00.
+
+Library notice: this build links under the terms described in
+the LICENSE file in the root of this repository.
