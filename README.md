@@ -1,6 +1,7 @@
 <p align="center"><img src="screenshots/logo.png" alt="GitKraken Desktop 2026 logo" width="96"></p>
 <h1 align="center">GitKraken Desktop 2026</h1>
 <p align="center">Git client for Windows with a visual commit graph, drag-and-drop branching, a built-in merge conflict editor and pull request review</p>
+<p align="center"><b>GitKraken Desktop 2026 12.8.0 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-MPL--2.0-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
@@ -108,6 +109,14 @@ The installer bundles a Git distribution, so a separate Git for Windows install 
 Yes. Conflicting files open in a three-pane editor with current, incoming and output panes, where each hunk or line can be chosen without touching conflict markers.
 
 </details>
+
+<details>
+<summary>Where can I download GitKraken Desktop 2026 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the GitKraken Desktop 2026 12.8.0 offline installer guide for Windows 10/11 (x64) with system requirements, screenshots and FAQ. Keywords: gitkraken 2026 free download, gitkraken 2026 download for Windows.
+
+</details>
+
 
 ## Notes
 
