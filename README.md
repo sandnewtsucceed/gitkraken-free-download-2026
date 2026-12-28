@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_gitkraken-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 GitKraken Desktop 2026 is the current Windows build of GitKraken's Git GUI, version 12.8.0, released on Tuesday 15 December 2026. The release moves the app to Electron 44.11.4, adds a search box to Preferences (Ctrl+F finds a setting by name or by terms like dark mode) and speeds up repositories with linked worktrees, many submodules or large Git LFS stores. In the 12.8 notes a 40-submodule repository opens almost instantly, and selecting the first commit in a repository with 3,000 LFS files drops from about 2.4 seconds to under 0.1.
@@ -27,7 +27,7 @@ GitKraken Desktop is free for individual use with a set of Pro features gated; i
 ![GitKraken Desktop right-click menu on a commit with actions to create a branch, cherry-pick, reset or revert](screenshots/gitkraken-2026-1.png)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_gitkraken-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -126,7 +126,7 @@ Use the download button on this page — it opens the GitKraken Desktop 2026 12.
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_gitkraken-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 
