@@ -32,7 +32,6 @@ GitKraken Desktop is free for individual use with a set of Pro features gated; i
 
 ## Features
 
-
 - **Visual commit graph:** Branches, tags and remotes drawn as lines over the history, with a click on a commit showing its files, diff and message in the side panel.
 - **Drag-and-drop Git actions:** Drag a branch label onto a commit to merge, rebase, fast-forward, cherry-pick or reset, and a right-click menu offers the same actions on any commit.
 - **Merge conflict editor:** Conflicts open in a three-pane view: incoming, current and output, with per-line or per-hunk choices instead of editing conflict markers by hand.
@@ -120,7 +119,6 @@ Use the download button on this page — it opens the GitKraken Desktop 2026 12.
 
 </details>
 
-
 ## Notes
 
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
@@ -128,9 +126,6 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="https://software-expert.cc/download_gitkraken-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
-
-
-*Search tags: gitkraken 2026 · gitkraken 2026 free download · gitkraken 2026 full version · gitkraken 2026 offline installer · gitkraken 2026 windows 11 · gitkraken 2026 windows 10 · gitkraken 2026 setup · gitkraken 2026 x64*
 
 ## Credits
 
